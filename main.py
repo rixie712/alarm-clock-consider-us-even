@@ -8,6 +8,7 @@ LINE = (
 
 
 def entry_line():
+    """Return the alarm clock's side of the story."""
     return LINE
 
 
@@ -16,6 +17,7 @@ def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as entry:
         entry.write(entry_line())
+    print(entry_line())
 
 
 if __name__ == "__main__":
